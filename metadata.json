@@ -1,0 +1,8 @@
+{
+  "name": "Professional Portfolio Foundation",
+  "description": "A high-performance, scalable React + TypeScript portfolio foundation with Framer Motion and Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
